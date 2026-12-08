@@ -1,0 +1,50 @@
+ /* ---- 💫 https://github.com/JaKooLit 💫 ---- */  
+ /* wallust template - colors-rofi */
+
+* {
+active-background: #B5C033;
+active-foreground: #E8EEED;
+normal-background: #000100;
+normal-foreground: #E8EEED;
+urgent-background: #C5D133;
+urgent-foreground: #E8EEED;
+
+alternate-active-background: #818734;
+alternate-active-foreground: #E8EEED;
+alternate-normal-background: #000100;
+alternate-normal-foreground: #E8EEED;
+alternate-urgent-background: #000100;
+alternate-urgent-foreground: #E8EEED;
+
+selected-active-background: #B5C033;
+selected-active-foreground: #000100;
+selected-normal-background: #B5C033;
+selected-normal-foreground: #000100;
+selected-urgent-background: #818734;
+selected-urgent-foreground: #000100;
+
+background-color: #000100;
+background: rgba(0,0,0,0.7);
+foreground: #E8EEED;
+border-color: #B5C033;
+
+color0: #000100;
+color1: #38618E;
+color2: #5D6325;
+color3: #616527;
+color4: #889026;
+color5: #949D26;
+color6: #8E9B99;
+color7: #D6DFDD;
+color8: #969C9B;
+color9: #4A81BE;
+color10: #7C8431;
+color11: #818734;
+color12: #B5C033;
+color13: #C5D133;
+color14: #BECFCC;
+color15: #D6DFDD;
+
+
+}
+
